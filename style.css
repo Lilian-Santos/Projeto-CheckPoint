@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #f1f1f1;
+}
+
+.links a {
+  text-decoration: none;
+  color: #000;
+  background-color: #f1f1f1;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+.imagem {
+  width: 70%;
+  margin: 30px 0;
+}
+
+p,
+li {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.texto-destaque {
+  color: #116059;
+  font-weight: bold;
+}
+
+#header {
+  background-color: #000;
+  padding: 30px 0;
+}
+
+#header .links {
+  margin-top: 30px;
+}
+
+#area-principal {
+  margin: 30px 0;
+}
+
+#area-principal .imagem-destaque {
+  width: 80%;
+}
+
+#introducao,
+#sobreNos {
+  margin: 30px 100px;
+}
+
+#introducao h2 {
+  font-weight: 500;
+  color: #116059;
+}
+
+#servicos {
+  background-color: #000;
+  color: #f1f1f1;
+  padding: 30px 100px;
+}
+
+#servicos span {
+  font-weight: bold;
+}
+
+#servicos p {
+  margin-top: 30px;
+}
+
+#servicos ul {
+  width: 480px;
+  margin: 30px auto;
+}
+
+#servicos ul li {
+  text-align: left;
+}
+
+#sobreNos h2,
+#contato h2 {
+  margin-bottom: 30px;
+}
+
+#contato {
+  background-color: #000;
+  color: #f1f1f1;
+  padding: 30px 100px;
+}
+
+#contato iframe {
+  margin-bottom: 30px;
+}
+
+#contato .links {
+  padding: 30px 0;
+}
+
+#contato .links li {
+  line-height: 50px;
+  list-style: none;
+}
+
+#contato img {
+  height: 50px;
+  width: auto;
+}
